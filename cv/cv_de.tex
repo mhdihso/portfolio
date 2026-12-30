@@ -1,0 +1,98 @@
+% Build: cd cv && latexmk -pdf cv_de.tex && cp cv_de.pdf ../content/media/documents/cv_2026.pdf
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,textcomp}
+\usepackage[top=1.7cm,bottom=1.6cm,left=2cm,right=2cm]{geometry}
+\usepackage{enumitem,titlesec,tabularx,array,xcolor}
+\usepackage[hidelinks,pdftitle={Lebenslauf Mehdi Hosseini},pdfauthor={Mehdi Hosseini}]{hyperref}
+\input{glyphtounicode}\pdfgentounicode=1
+\pagestyle{empty}\setlength{\parindent}{0pt}
+\raggedright\hyphenpenalty=10000\exhyphenpenalty=10000
+\definecolor{accent}{HTML}{1F4E79}
+\titleformat{\section}{\large\bfseries\color{accent}}{}{0pt}{}[{\color{accent}\titlerule}]
+\titlespacing*{\section}{0pt}{11pt}{5pt}
+\setlist[itemize]{leftmargin=1.2em,itemsep=1.5pt,topsep=2pt,parsep=0pt,partopsep=0pt,label=\textbullet}
+\newcommand{\entry}[3]{\textbf{#1}\hfill #2\\*#3\par\nopagebreak}
+\newcommand{\gap}{\vspace{6pt}}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Mehdi Hosseini}\\[2pt]
+{\small offizieller Name: Seyedmahdi Hosseini}\\[4pt]
+Tübingen, Baden-Württemberg\\
+\href{mailto:mahdihos38de@gmail.com}{mahdihos38de@gmail.com} \,|\, +49 176 22780983 \,|\, \href{https://mhdi.me}{mhdi.me}\\
+\href{https://www.linkedin.com/in/mehdi-hoseyni}{linkedin.com/in/mehdi-hoseyni} \,|\, \href{https://github.com/mhdihso}{github.com/mhdihso}
+\end{center}
+
+\section{Kurzprofil}
+Backend-Entwickler und Informatik-Masterstudent mit fünf Jahren Erfahrung als Mitgründer eines Softwareunternehmens. Schwerpunkte: Python/Django, REST-APIs und SQL-Datenbanken. Aktuell Werkstudent bei Robert Bosch. Ab Herbst 2027 verfügbar für eine Vollzeitstelle als Backend- oder Softwareentwickler. Deutsch C1.
+
+\section{Berufserfahrung}
+\entry{Werkstudent Softwareentwicklung}{Apr. 2026 -- heute}{Robert Bosch GmbH, Mobility Electronics Quality, Reutlingen}
+\begin{itemize}
+\item Entwicklung und Erweiterung interner Webanwendungen für Qualitätsreporting und Risikoanalyse mit OutSystems, SQL und JavaScript
+\item Analyse und Behebung von Fehlern in produktiv genutzten Anwendungen, z.\,B. doppelt angelegte Datensätze beim Speichern mehrstufiger Formulare
+\item Pflege und Erweiterung der SQL-Datenbanken hinter den Qualitätsmanagementsystemen
+\item Entwicklung von KI-bezogenen Datenpipelines für die Qualitätsanalytik mit Python und SQL
+\end{itemize}\gap
+\entry{IT-Praktikant, System- und Projektmanagement}{2025}{Deutsche Bundesbank, Hannover}
+\begin{itemize}
+\item SQL-basierte Validierung von Daten für IT-Anwendungen im Umfeld der Geldpolitik
+\item Unterstützung interner Tests und Analyse datenbankgestützter Systeme
+\end{itemize}\gap
+\entry{Mitgründer und Backend-Entwickler}{2019 -- 2024}{NoyanFanavarArya, Iran}
+\begin{itemize}
+\item Mitaufbau des Softwareunternehmens hinter dem Produkt MadTalk; heute über 40 Kunden und mehr als 15 Mitarbeitende (Stand Nov. 2026)
+\item Entwurf und Betrieb von Backend-Services und REST-APIs mit Python, Django und FastAPI für mehrere Client-Anwendungen
+\item Betrieb von PostgreSQL, MongoDB und Redis in Produktion; Optimierung langsamer Abfragen durch Indizes, Schema-Anpassungen und Analyse der Ausführungspläne
+\item Ereignisgesteuerte Kommunikation zwischen Services mit Apache Kafka
+\item Containerisierung aller Services mit Docker und Docker Swarm, CI/CD und Administration der Linux-Server
+\end{itemize}
+
+\section{Technische Kenntnisse}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{\textwidth}{@{}>{\bfseries}p{3.9cm}>{\raggedright\arraybackslash}X@{}}
+Sprachen & Python, SQL, JavaScript, TypeScript, Java; C++ (Projekterfahrung)\\
+Backend & Django, FastAPI, REST-APIs, Apache Kafka\\
+Datenbanken & PostgreSQL, SQL Server, MySQL, MongoDB, Redis, DuckDB\\
+Infrastruktur & Docker, Docker Swarm, Linux, Git, CI/CD\\
+KI und Daten & MCP-Server, Datenpipelines, pandas, scikit-learn, Streamlit\\
+Low-Code & OutSystems\\
+\end{tabularx}
+
+\newpage
+\section{Ausgewählte Projekte}
+\entry{Lectio Lab: ILIAS für KI-Agenten}{Juli -- Sept. 2026}{Python, TypeScript, MCP \,|\, Open Source, mit Kourosh Sharifi \,|\, \href{https://github.com/Lectio-Lab/ilias_portal}{github.com/Lectio-Lab/ilias\_portal}}
+\begin{itemize}
+\item Lokale Integration, mit der Lehrende Kursmaterial und Noten über ihren KI-Agenten in ILIAS veröffentlichen
+\item Nach Nutzerfeedback vom Webportal auf einen schlanken MCP-Dienst umgestellt und dabei rund 5.400 Zeilen Code entfernt
+\item Jede Änderung an Übungen und Noten wird nach dem Schreiben erneut gelesen und geprüft
+\end{itemize}\gap
+\entry{Procora: eine Python-API für Stored Procedures}{2026}{Python \,|\, Open Source \,|\, \href{https://github.com/mhdihso/procora}{github.com/mhdihso/procora}}
+\begin{itemize}
+\item Typisierte Bibliothek für SQL Server, PostgreSQL und MySQL mit automatischer Erkennung der Prozedur-Metadaten
+\item CI-Tests gegen echte Datenbanken in sieben Versionen der drei Systeme
+\end{itemize}\gap
+\entry{Rekursives SQL in DuckDB}{Sommer 2026}{Seminararbeit, Universität Tübingen \,|\, \href{https://github.com/mhdihso/Database_seminar_Distance_Vector_Routing}{Quellcode auf GitHub}}
+\begin{itemize}
+\item Vergleich von rekursiven Standard-CTEs und \texttt{USING KEY} am Beispiel von Distance-Vector-Routing
+\item In einem Testlauf mit acht Knoten 92\,\% weniger rekursive Zeilen (56 statt 716) bei gleichem Ergebnis
+\end{itemize}\gap
+\entry{PixDB: Bildanalyse in DuckDB}{2026 -- heute}{C++17 \,|\, Open Source \,|\, \href{https://github.com/mhdihso/PixDB}{github.com/mhdihso/PixDB}}
+\begin{itemize}
+\item DuckDB-Erweiterung, mit der sich Metadaten von Bildsammlungen direkt per SQL abfragen lassen
+\end{itemize}
+
+\section{Ausbildung}
+\entry{M.Sc. Informatik}{2025 -- voraussichtlich Sept. 2027}{Universität Tübingen}
+\begin{itemize}
+\item Schwerpunkte: Datenbanksysteme, Suchmaschinen, Sprachmodelle und maschinelles Lernen
+\end{itemize}\gap
+\entry{B.Sc. Informatik}{Abschluss 2024}{Universität Zanjan, Iran}
+\begin{itemize}
+\item Drei Jahre Tutor für fortgeschrittene Programmierung
+\end{itemize}
+
+\section{Sprachen}
+Deutsch: C1 (telc Deutsch C1 Hochschule) \,|\, Englisch: B2 \,|\, Persisch: Muttersprache
+\end{document}

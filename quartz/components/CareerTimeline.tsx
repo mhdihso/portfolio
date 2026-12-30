@@ -26,7 +26,7 @@ const timelineItems = [
     period: "2019 – 2024",
     role: "Co-Founder & Backend Lead",
     org: "NoyanFanavarArya",
-    detail: "Kafka · Kubernetes · Docker Swarm · 5yr ownership",
+    detail: "Django · PostgreSQL · Kafka · Docker Swarm",
     current: false,
   },
   {

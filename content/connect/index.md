@@ -8,7 +8,7 @@ tags:
 <div class="contact-dashboard">
   <div class="contact-status-card">
     <div class="status-indicator">🟢 <strong>Availability Status</strong></div>
-    <p>Open for <strong>Backend Engineering, Systems Engineering, and Database Architecture</strong> roles (Working Student, Internship, or Full-Time roles in Germany and Remote).</p>
+    <p>Open for full-time <strong>Backend and Software Engineer</strong> roles in Germany or remote, starting around autumn 2027. Until then, I am open to a <strong>Master's thesis with a company</strong>.</p>
   </div>
 </div>
 
@@ -39,8 +39,8 @@ tags:
   <a href="/media/documents/cv_2026.pdf" target="_blank" class="action-card highlight-action">
     <div class="action-icon">📄</div>
     <div class="action-info">
-      <div class="action-title">Download Resume (PDF)</div>
-      <div class="action-sub">Latest 2026 Curriculum Vitae</div>
+      <div class="action-title">Download CV (PDF, German)</div>
+      <div class="action-sub">Lebenslauf · updated December 2026</div>
     </div>
   </a>
 </div>
