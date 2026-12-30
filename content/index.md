@@ -1,6 +1,6 @@
 ---
 title: Mehdi Hosseini
-description: Backend engineer and co-founder with 5+ years building production backend systems, APIs, and databases. M.Sc. Computer Science, University of Tübingen. Currently at Robert Bosch GmbH.
+description: Backend engineer and co-founder with 5 years building production backend systems, APIs, and databases. M.Sc. Computer Science, University of Tübingen. Currently at Robert Bosch GmbH.
 ---
 
 <div class="profile-hero">
@@ -15,7 +15,7 @@ description: Backend engineer and co-founder with 5+ years building production b
       <span class="cred-badge">🏛️ Deutsche Bundesbank</span>
       <span class="cred-badge">🚀 Co-Founder · 5 Years</span>
       <span class="cred-badge">🎓 M.Sc. · Univ. of Tübingen</span>
-      <span class="cred-badge status-open">🟢 Open to Backend / Systems Roles</span>
+      <span class="cred-badge status-open">🟢 Open to Backend / Software Engineer Roles · from autumn 2027</span>
     </div>
   </div>
 </div>

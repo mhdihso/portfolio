@@ -7,7 +7,7 @@ tags:
 
 ## Who I Am
 
-I am **Mehdi Hosseini**, a backend engineer and Computer Science Master's student at the **University of Tübingen**. I have spent the past five years building and shipping real software — not as a team member inheriting a codebase, but as a **co-founder** who owned the engineering decisions, the infrastructure, and the consequences when things broke.
+I am **Mehdi Hosseini**, a backend engineer and Computer Science Master's student at the **University of Tübingen**. I spent five years (2019–2024) building and shipping real software — not as a team member inheriting a codebase, but as a **co-founder** who owned the engineering decisions, the infrastructure, and the consequences when things broke.
 
 I designed REST APIs, managed relational and non-relational databases in production, built containerized deployments with Docker, and learned how systems fail by being the person who had to fix them. That experience shapes how I think about software: **correctness, reliability, and maintainability** are not afterthoughts.
 
@@ -64,7 +64,7 @@ The most valuable part of this experience is the accountability — when somethi
 - Building AI-related data pipelines and processing workflows
 - Using Python, SQL, JavaScript, and OutSystems in a production enterprise environment
 
-Working here means operating inside real engineering constraints: legacy codebases, cross-functional teams, enterprise compliance, and the discipline that comes from building software that a Fortune 100 company depends on.
+Working here means operating inside real engineering constraints: legacy codebases, cross-functional teams, enterprise compliance, and the discipline that comes from building software that one of the world's largest engineering companies depends on.
 
 ---
 
@@ -84,6 +84,7 @@ Three months, honest scope. But the institutional context matters: these are sys
 
 ### M.Sc. Computer Science · University of Tübingen · 2025 – Present
 
+- Expected graduation: around September 2027
 - Focus: scalable systems, databases, AI systems
 - **Ongoing Systems Project:** [[projects/pixdb|PixDB]] — C++ DuckDB extension for image metadata, visual features, ASCII rendering, and future vector similarity search
 - **Seminar:** Recursive features and execution models in DuckDB — [[projects/duckdb-recursive-features|Distance-Vector Routing with USING KEY]]
@@ -111,7 +112,7 @@ Three months, honest scope. But the institutional context matters: these are sys
 
 ## What I'm Looking For
 
-Senior backend engineering roles where I can work on systems that matter — not CRUD apps, but services with real scale, real data, or real constraints. I am most effective when given ownership and room to think about architecture, not just implementation.
+A full-time **Backend or Software Engineer** role in Germany, starting around autumn 2027 when I finish my Master's. Before that, I am open to a **Master's thesis with a company**. I want to work on services with real scale, real data, or real constraints. I am most effective when given ownership and room to think about architecture, not just implementation.
 
 I am happy to be challenged on algorithms, system design, and database internals in interviews. My background is broad but I know where my depth is.
 
